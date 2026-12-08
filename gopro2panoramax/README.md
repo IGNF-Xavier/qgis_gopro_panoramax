@@ -2,11 +2,6 @@
 
 Videos GoPro (HERO5 a HERO11+) -> images JPEG geotaguees -> envoi sur Panoramax.
 
-Etat : **v0.1.0, coeur + ligne de commande**. Teste sur un faux serveur local et sur une
-video reelle avec une trace GPX fictive. **Jamais teste sur un vrai serveur Panoramax** ni avec
-une video contenant un vrai GPS de camera (la lecture GPS9 est validee sur des donnees de test
-fabriquees selon la specification GPMF).
-
 ## Architecture
 
 | Module | Role | Dependances |
@@ -107,10 +102,8 @@ En cas d'echec, la trace GPX du telephone sert de secours (`--gpx`).
 - Chaque video est echantillonnee independamment : au raccord de deux fichiers d'une meme prise,
   l'espacement des images peut etre irregulier une fois.
 - Routes d'envoi, de liste, de suppression et de modification lues dans la specification OpenAPI
-  v2.17 de panoramax.ign.fr ; a revalider sur chaque instance (`/api/docs/swagger`).
+  v2.17 de panoramax.ign.fr (`/api/docs/swagger`).
 - Liste des lots : la specification ne donne pas de filtre "tout" en exemple. L'outil essaie
-  `completed = TRUE OR completed = FALSE`, puis un filtre vide si le serveur refuse. Non verifie
-  sur un vrai serveur.
-- Changer la visibilite modifie le lot puis chacune de ses sequences ; le comportement exact cote
-  serveur (propagation, re-traitement) n'est pas verifie.
+  `completed = TRUE OR completed = FALSE`, puis un filtre vide si le serveur refuse.
+- Changer la visibilite modifie le lot puis chacune de ses sequences.
 - Le journal local ne connait que les envois faits avec cet outil ; `list` montre les autres via le serveur.
