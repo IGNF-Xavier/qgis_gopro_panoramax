@@ -1,0 +1,18 @@
+[general]
+name=Panoramax GoPro
+qgisMinimumVersion=3.28
+description=Verifier le GPS d'une video GoPro, charger les images geotaguees, les envoyer sur Panoramax et gerer ses envois.
+about=Facilite le parcours GoPro -> Panoramax : verification de la trace GPS d'une video (telemetrie GPMF, GPX de secours), couches QGIS de la trace et des images, ecartement des images floues, connexion a l'instance Panoramax (IGN par defaut) par le navigateur avec jeton range dans le gestionnaire d'authentification de QGIS, envoi par l'API, liste, visibilite et suppression de ses envois, affichage des sequences envoyees. L'extraction des images depuis la video se fait avec l'outil en ligne de commande gopro2panoramax (decodeur video non embarquable dans un plugin). Extension experimentale et non officielle.
+version=0.1.0
+author=Xavier Thauvin
+email=
+repository=https://github.com/IGNF-Xavier/qgis_gopro_panoramax
+tracker=https://github.com/IGNF-Xavier/qgis_gopro_panoramax/issues
+homepage=https://github.com/IGNF-Xavier/qgis_gopro_panoramax#readme
+tags=panoramax,gopro,street-level,imagery,gps,photo360
+category=Plugins
+icon=icon.svg
+experimental=True
+deprecated=False
+supportsQt6=False
+hasProcessingProvider=yes

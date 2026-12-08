@@ -1,0 +1,21 @@
+# donnees personnelles : videos, traces, images (ne jamais versionner)
+*.MP4
+*.mp4
+*.LRV
+*.THM
+*.gpx
+*.jpg
+*.jpeg
+work/
+
+# produits de construction
+*.zip
+*.whl
+dist/
+build/
+*.egg-info/
+__pycache__/
+*.pyc
+
+# copie generee du coeur dans le plugin (python sync_core.py)
+qgis_panoramax_gopro/panoramax_gopro/core/
